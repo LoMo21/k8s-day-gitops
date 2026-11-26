@@ -1,0 +1,6 @@
+apiVersion: v2
+name: hello-web
+description: Déploie nginxdemos/hello avec un Deployment et un Service
+type: application
+version: 0.1.0        # version du CHART (à incrémenter à chaque modif du chart)
+appVersion: "0.4"     # version de l'APPLI déployée (sert de tag d'image par défaut)
