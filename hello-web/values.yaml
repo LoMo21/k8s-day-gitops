@@ -2,7 +2,7 @@ replicaCount: 3
 
 image:
   repository: nginxdemos/hello
-  tag: "0.4-plain-text"                 # vide → appVersion du Chart.yaml ("0.4")
+  tag: ""                 # vide → appVersion du Chart.yaml ("0.4")
   pullPolicy: IfNotPresent
 
 service:
